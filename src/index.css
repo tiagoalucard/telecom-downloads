@@ -9,25 +9,31 @@ All colors MUST be HSL.
 @layer base {
   :root {
     --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    --foreground: 193 93% 25%;
 
     --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    --card-foreground: 193 93% 25%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
+    --popover-foreground: 193 93% 25%;
 
-    --primary: 222.2 47.4% 11.2%;
-    --primary-foreground: 210 40% 98%;
+    --primary: 193 93% 44%;
+    --primary-foreground: 0 0% 100%;
 
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    --secondary: 193 93% 96%;
+    --secondary-foreground: 193 93% 25%;
 
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
+    --muted: 193 30% 96%;
+    --muted-foreground: 193 30% 50%;
 
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
+    --accent: 193 93% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    /* Garcia Telecom specific tokens */
+    --telecom-blue: 193 93% 44%;
+    --telecom-light: 193 50% 95%;
+    --gradient-telecom: linear-gradient(135deg, hsl(193 93% 44%), hsl(193 93% 55%));
+    --shadow-telecom: 0 10px 30px -10px hsl(193 93% 44% / 0.3);
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;

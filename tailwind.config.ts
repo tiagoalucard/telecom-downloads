@@ -52,6 +52,10 @@ export default {
 					DEFAULT: 'hsl(var(--card))',
 					foreground: 'hsl(var(--card-foreground))'
 				},
+				telecom: {
+					blue: 'hsl(var(--telecom-blue))',
+					light: 'hsl(var(--telecom-light))'
+				},
 				sidebar: {
 					DEFAULT: 'hsl(var(--sidebar-background))',
 					foreground: 'hsl(var(--sidebar-foreground))',
@@ -84,11 +88,28 @@ export default {
 					to: {
 						height: '0'
 					}
+				},
+				'pulse-wifi': {
+					'0%, 100%': { 
+						transform: 'scale(1)',
+						opacity: '1'
+					},
+					'50%': { 
+						transform: 'scale(1.1)',
+						opacity: '0.8'
+					}
 				}
 			},
 			animation: {
 				'accordion-down': 'accordion-down 0.2s ease-out',
-				'accordion-up': 'accordion-up 0.2s ease-out'
+				'accordion-up': 'accordion-up 0.2s ease-out',
+				'pulse-wifi': 'pulse-wifi 2s ease-in-out infinite'
+			},
+			backgroundImage: {
+				'gradient-telecom': 'var(--gradient-telecom)'
+			},
+			boxShadow: {
+				'telecom': 'var(--shadow-telecom)'
 			}
 		}
 	},
