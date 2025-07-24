@@ -65,7 +65,7 @@ const Index = () => {
                   </p>
                   
                   <Button 
-                    onClick={() => handleDownload('CONTRATO_SERVIÇOS_DIGITAIS.pdf')}
+                    onClick={() => handleDownload('TDPJ.pdf')}
                     className="w-full bg-gradient-telecom hover:shadow-telecom hover:scale-105 transition-all duration-300"
                     size="lg"
                   >
@@ -91,7 +91,7 @@ const Index = () => {
                   </p>
                   
                   <Button 
-                    onClick={() => handleDownload('TDPJ.pdf')}
+                    onClick={() => handleDownload('CONTRATO_SERVIÇOS_DIGITAIS.pdf')}
                     variant="outline"
                     className="w-full border-primary hover:bg-primary hover:text-primary-foreground hover:shadow-telecom hover:scale-105 transition-all duration-300"
                     size="lg"
