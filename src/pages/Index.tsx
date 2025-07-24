@@ -57,7 +57,7 @@ const Index = () => {
                 
                 <div className="text-center">
                   <h3 className="text-xl font-semibold text-foreground mb-2">
-                    Contrato Residencial
+                    Contrato Garcia Telecomunicações
                   </h3>
                   <p className="text-muted-foreground mb-6">
                     Contrato padrão para serviços de internet residencial, incluindo instalação, 
@@ -70,7 +70,7 @@ const Index = () => {
                     size="lg"
                   >
                     <Download className="mr-2" size={20} />
-                    Baixar Contrato Residencial
+                    Baixar Contrato Garcia Telecomunicações
                   </Button>
                 </div>
               </div>
@@ -83,7 +83,7 @@ const Index = () => {
                 
                 <div className="text-center">
                   <h3 className="text-xl font-semibold text-foreground mb-2">
-                    Contrato Empresarial
+                    Contrato Nets Fibra
                   </h3>
                   <p className="text-muted-foreground mb-6">
                     Contrato especializado para empresas, com soluções corporativas, 
@@ -97,7 +97,7 @@ const Index = () => {
                     size="lg"
                   >
                     <Download className="mr-2" size={20} />
-                    Baixar Contrato Empresarial
+                    Baixar Contrato Nets Fibra
                   </Button>
                 </div>
               </div>
