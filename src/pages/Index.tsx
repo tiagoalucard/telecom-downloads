@@ -3,11 +3,11 @@ import { Card } from "@/components/ui/card";
 import { Wifi, Download, FileText } from "lucide-react";
 
 const Index = () => {
-  const handleDownload = (contractType: string) => {
-    // Simular download - em produção, estes seriam links reais para os contratos
+  const handleDownload = (fileName: string) => {
     const link = document.createElement('a');
-    link.href = '#'; // Aqui seria o URL real do contrato
-    link.download = `Contrato_Garcia_Telecomunicacoes_${contractType}.pdf`;
+    link.href = `/${fileName}`;
+    link.download = fileName;
+    link.target = '_blank';
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -65,7 +65,7 @@ const Index = () => {
                   </p>
                   
                   <Button 
-                    onClick={() => handleDownload('Residencial')}
+                    onClick={() => handleDownload('CONTRATO_SERVIÇOS_DIGITAIS.pdf')}
                     className="w-full bg-gradient-telecom hover:shadow-telecom hover:scale-105 transition-all duration-300"
                     size="lg"
                   >
@@ -91,7 +91,7 @@ const Index = () => {
                   </p>
                   
                   <Button 
-                    onClick={() => handleDownload('Empresarial')}
+                    onClick={() => handleDownload('TDPJ.pdf')}
                     variant="outline"
                     className="w-full border-primary hover:bg-primary hover:text-primary-foreground hover:shadow-telecom hover:scale-105 transition-all duration-300"
                     size="lg"
